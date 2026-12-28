@@ -1,0 +1,21 @@
+# Ambiente virtual e caches do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dados brutos da API: grandes e regeneráveis.
+# Ouro e prata processados ficam no git para o painel abrir sem novo download.
+data/bronze/**
+!data/bronze/README.md
+!data/bronze/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

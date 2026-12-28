@@ -1,0 +1,8 @@
+# Dependências do projeto. Versões mínimas para funcionar no Windows com Python 3.11+.
+pandas>=2.2
+requests>=2.31
+streamlit>=1.32
+plotly>=5.18
+pytest>=8.0
+# Lê as planilhas .xls do FUNDEB publicadas pelo Tesouro.
+xlrd>=2.0.1
